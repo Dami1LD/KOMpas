@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-kompas}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-kompas}
+      POSTGRES_DB: ${POSTGRES_DB:-kompas}
+    ports:
+      - '5432:5432'
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:
