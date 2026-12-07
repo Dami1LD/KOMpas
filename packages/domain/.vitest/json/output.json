@@ -1,0 +1,77 @@
+{
+  "numTotalTestSuites": 1,
+  "numPassedTestSuites": 0,
+  "numFailedTestSuites": 1,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 3,
+  "numPassedTests": 1,
+  "numFailedTests": 2,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1796614707386,
+  "success": false,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [],
+          "fullName": "Smooth altitude for flat profile",
+          "status": "passed",
+          "title": "Smooth altitude for flat profile",
+          "duration": 5.996452999999974,
+          "failureMessages": [],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "Smooth altitude for flat profile with +2m noise must be have less than 1% slope",
+          "status": "failed",
+          "title": "Smooth altitude for flat profile with +2m noise must be have less than 1% slope",
+          "duration": 7.7241109999999935,
+          "failureMessages": [
+            "AssertionError: expected 0.04000000000000057 to be less than 0.01\n    at /home/damien/perso/KOMpas/packages/domain/src/pacing/smooth-altitude.test.ts:25:29\n    at file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35\n    at file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26\n    at file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20\n    at new Promise (<anonymous>)\n    at runWithCancel (file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3397:10)\n    at file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3381:20\n    at new Promise (<anonymous>)\n    at runWithTimeout (file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3339:10)\n    at file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3989:64"
+          ],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "Smooth altitude for flat profile with -2m noise must be have less than 1% slope",
+          "status": "failed",
+          "title": "Smooth altitude for flat profile with -2m noise must be have less than 1% slope",
+          "duration": 2.7463169999999764,
+          "failureMessages": [
+            "AssertionError: expected 0.02857142857142918 to be less than 0.01\n    at /home/damien/perso/KOMpas/packages/domain/src/pacing/smooth-altitude.test.ts:41:29\n    at file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35\n    at file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26\n    at file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20\n    at new Promise (<anonymous>)\n    at runWithCancel (file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3397:10)\n    at file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3381:20\n    at new Promise (<anonymous>)\n    at runWithTimeout (file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3339:10)\n    at file:///home/damien/perso/KOMpas/node_modules/.pnpm/vitest@5.1.2_@types+node@22.20.7_vite@8.4.1_@types+node@22.20.7_esbuild@0.28.2_terser@5.51.4_yaml@2.9.1_/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3989:64"
+          ],
+          "meta": {},
+          "tags": [],
+          "benchmarks": []
+        }
+      ],
+      "startTime": 1796614707870,
+      "endTime": 1796614707886.7463,
+      "status": "failed",
+      "message": "",
+      "name": "/home/damien/perso/KOMpas/packages/domain/src/pacing/smooth-altitude.test.ts"
+    }
+  ]
+}
