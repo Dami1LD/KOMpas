@@ -20,6 +20,50 @@ describe('chunkProfile — découpage', () => {
     ]);
   });
 
+  test('dernier tronçon < 10 m : fusionné avec le précédent', () => {
+    const profile = ramp(205, 5);
+
+    const chunks = chunkProfile(profile);
+
+    expect(chunks.map((c) => [c.fromInMeter, c.toInMeters])).toEqual([
+      [0, 100],
+      [100, 205],
+    ]);
+    expect(chunks[1].gradePercent).toBeCloseTo(5);
+  });
+
+  test('dernier tronçon de 10 m pile : conservé', () => {
+    const chunks = chunkProfile(ramp(210, 5));
+
+    expect(chunks.map((c) => [c.fromInMeter, c.toInMeters])).toEqual([
+      [0, 100],
+      [100, 200],
+      [200, 210],
+    ]);
+  });
+
+  test('dernier tronçon de 9,99 m : fusionné', () => {
+    const chunks = chunkProfile(ramp(209.99, 5));
+
+    expect(chunks).toHaveLength(2);
+    expect(chunks[1].toInMeters).toBe(209.99);
+  });
+
+  test('profil < 10 m : un seul tronçon conservé', () => {
+    const chunks = chunkProfile(ramp(5, 5));
+
+    expect(chunks).toHaveLength(1);
+    expect([chunks[0].fromInMeter, chunks[0].toInMeters]).toEqual([0, 5]);
+  });
+
+  test('fusion : pente recalculée sur le tronçon fusionné', () => {
+    const profile: Profile = { distance: [0, 100, 205], altitude: [0, 0, 10.5] };
+
+    const chunks = chunkProfile(profile);
+
+    expect(chunks[1].gradePercent).toBeCloseTo(10);
+  });
+
   test('distance multiple exacte : pas de tronçon de longueur 0', () => {
     const chunks = chunkProfile(ramp(300, 5));
     expect(chunks).toHaveLength(3);

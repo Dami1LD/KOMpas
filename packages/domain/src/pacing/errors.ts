@@ -20,3 +20,10 @@ export class InvalidChunkSizeError extends Error {
     this.name = 'InvalidChunkSizeError';
   }
 }
+
+export class InvalidTargetTimeError extends Error {
+  constructor(targetTimeInSec: number) {
+    super(`Invalid target time: ${targetTimeInSec}. Target time must be a positive number.`);
+    this.name = 'InvalidTargetTimeError';
+  }
+}

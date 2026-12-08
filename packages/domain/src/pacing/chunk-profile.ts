@@ -5,6 +5,7 @@ import { Chunk, Profile } from './types';
 const MIN_CHUNK_M = 50;
 const MAX_CHUNK_M = 200;
 const MAX_GRADE_PCT = 45;
+const MIN_LAST_CHUNK_M = 10;
 
 export function chunkProfile(profile: Profile, chunkSizeInMeters: number = 100): Chunk[] {
   if (
@@ -19,6 +20,7 @@ export function chunkProfile(profile: Profile, chunkSizeInMeters: number = 100):
 
   const bounds = [0];
   for (let k = 1; k * chunkSizeInMeters < total; k++) bounds.push(k * chunkSizeInMeters);
+  if (bounds.length > 1 && total - bounds[bounds.length - 1] < MIN_LAST_CHUNK_M) bounds.pop();
   bounds.push(total);
 
   const alts = bounds.map((b) => interpolate(profile.distance, profile.altitude, b));
