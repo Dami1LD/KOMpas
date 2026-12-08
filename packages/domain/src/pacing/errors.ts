@@ -4,3 +4,19 @@ export class InvalidSlopeError extends Error {
     this.name = 'InvalidSlopeError';
   }
 }
+
+export class InvalidProfileError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = 'InvalidProfileError';
+  }
+}
+
+export class InvalidChunkSizeError extends Error {
+  constructor(chunkSize: number) {
+    super(
+      `Invalid chunk size: ${chunkSize}. Chunk size must be a positive number between 50 and 200.`,
+    );
+    this.name = 'InvalidChunkSizeError';
+  }
+}
