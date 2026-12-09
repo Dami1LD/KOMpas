@@ -27,3 +27,12 @@ export class InvalidTargetTimeError extends Error {
     this.name = 'InvalidTargetTimeError';
   }
 }
+
+export class InvalidSliceIndexesError extends Error {
+  constructor(startIndex: number, endIndex: number) {
+    super(
+      `Invalid slice indexes: startIndex=${startIndex}, endIndex=${endIndex}. Start index must be less than or equal to end index and both must be non-negative integers and within the bounds of the effort stream.`,
+    );
+    this.name = 'InvalidSliceIndexesError';
+  }
+}

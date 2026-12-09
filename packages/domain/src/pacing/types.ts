@@ -13,8 +13,8 @@ export type PlanChunk = Chunk & {
   cumTargetTimeInSec: number;
 };
 export type ComparedChunk = PlanChunk & {
-  prTimeInSec: number;
-  prPaceInSecPerKm: number;
+  effortTimeInSec: number;
+  effortPaceInSecPerKm: number;
   deltaSec: number;
   cumDeltaSec: number;
 };
