@@ -1,16 +1,17 @@
 export const STRAVA_CLIENT = Symbol('STRAVA_CLIENT');
 
 export interface StravaClient {
-  getSegment(segmentId: string): Promise<StravaSegment>;
+  getSegment(segmentId: string, token: string): Promise<StravaSegment>;
   getSegmentEfforts(
     segmentId: string,
+    token: string,
     startDateLocal?: Date,
     endDateLocal?: Date,
     perPage?: number,
   ): Promise<StravaSegmentEffort[]>;
-  getSegmentEffort(effortId: string): Promise<StravaSegmentEffort>;
-  getSegmentStreams(segmentId: string): Promise<StravaSegmentStream>;
-  getSegmentEffortStreams(effortId: string): Promise<StravaEffortStream>;
+  getSegmentEffort(effortId: string, token: string): Promise<StravaSegmentEffort>;
+  getSegmentStreams(segmentId: string, token: string): Promise<StravaSegmentStream>;
+  getSegmentEffortStreams(effortId: string, token: string): Promise<StravaEffortStream>;
 }
 
 export interface StravaSegmentSummary {
